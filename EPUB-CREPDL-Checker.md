@@ -14,7 +14,7 @@ Windowsです。バージョンは確認していません。Windows以外の環
 
 ## インストールの仕方
 
-[インストーラ](http://www.asahi-net.or.jp/~eb2m-mrt/crepdlv2/EPUB/AISetupProject.msi)があります。
+[インストーラ](http://www.asahi-net.or.jp/~eb2m-mrt/crepdlv2/EPUB/EPUBConsoleApplicationSetup.msi)があります。
 作成されるディレクトリのEPUBConsoleApplication.exeにEPUBファイル名を指定して起動すれば動作するはずです。
 
 ## ライセンス
